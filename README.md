@@ -21,3 +21,6 @@ FIFO structure used in scheduling.
 ## Ejercicios grafos (Graphs)
 Application of the graphs technique.
 Nodes connected by edges, representing relationships.
+
+# Language
+Python
